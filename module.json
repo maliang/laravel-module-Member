@@ -1,0 +1,24 @@
+{
+    "name": "Member",
+    "alias": "member",
+    "description": "会员模块，提供用户认证、资料管理、会员等级等功能",
+    "keywords": ["member", "user", "auth", "profile"],
+    "version": "1.0.0",
+    "type": "core",
+    "priority": 10,
+    "source": "core",
+    "market_id": null,
+    "repository": null,
+    "requires": [],
+    "license": {
+        "type": "free",
+        "key": null,
+        "domains": null,
+        "expires_at": null
+    },
+    "providers": [
+        "Modules\\Member\\Providers\\MemberServiceProvider",
+        "Modules\\Member\\Providers\\RouteServiceProvider"
+    ],
+    "files": []
+}
